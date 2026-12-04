@@ -6,4 +6,5 @@
 0.0.0.0 redlib.thepixora.com
 0.0.0.0 redlib.hbubli.cc
 0.0.0.0 redlib.utilibre.org
+0.0.0.0 reddit.jeremyh.xyz
 0.0.0.0 redlib.zanity.net
